@@ -13,7 +13,7 @@
 - **111 个模组**，全部内置在 `overrides/mods/`（`files: []`，零 CDN 下载项，装完即玩）
 - `config/` 160 个文件、`resourcepacks/` 8 个、`shaderpacks/` 5 个、`options.txt`
 - 渲染与优化：Sodium 0.9.2 + Sodium Extra 0.9.5 + Reese's Sodium Options 2.2.5 + Iris 1.11.7 + Voxy 0.2.20-beta（同一套已验证兼容的组合）+ Lithium、C2ME、ImmediatelyFast、ModernFix、Entity Culling、Chunks Fade In 3.0.29、Ixeris、Voxy Server Side
-- 体验模组：Xaero 小地图/世界地图、Jade、REI、Litematica + malilib + Tweakeroo + MiniHUD + TweakerMore + Item Scroller、Litematica Printer、TCO、Chromatic、XPlus KeyHints、Zoomify、Toby's Camera、Voice Chat、WorldEdit、Flashback 等
+- 体验模组：Xaero 小地图/世界地图、Jade、REI、Litematica + malilib + Tweakeroo + MiniHUD + TweakerMore + Item Scroller、Litematica Printer、XPlus KeyHints、Zoomify、Toby's Camera、Voice Chat、WorldEdit、Flashback、Chord、InventoryProfilesNext、MouseTweaks、Controlling、BetterF3、AppleSkin 等
 - `options.txt` 已默认启用材质包与光影，语言 zh_cn
 
 ## 比主线包多做的事
