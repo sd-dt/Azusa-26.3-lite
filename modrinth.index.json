@@ -1,0 +1,12 @@
+{
+  "formatVersion": 1,
+  "game": "minecraft",
+  "versionId": "1.0.0",
+  "name": "Azusa-26.3-lite",
+  "summary": "Azusa 26.3 轻量客户端整合包（MC 26.3 / Fabric 0.20.1），模组全内置，离线可装",
+  "files": [],
+  "dependencies": {
+    "minecraft": "26.3",
+    "fabric-loader": "0.20.1"
+  }
+}

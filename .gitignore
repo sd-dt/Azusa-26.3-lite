@@ -1,0 +1,9 @@
+# ---- 整合包成品（走 Releases 附件，不入库）----
+*.mrpack
+*.zip
+
+# ---- 系统 / 编辑器 ----
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini

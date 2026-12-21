@@ -1,0 +1,9 @@
+# 构建备注
+
+- 实例源：`versions\Azusa-26.3-lite`（Minecraft 26.3 / Fabric 0.20.1）
+- 打包：`D:\1sd_dt\packs\_tmp\build_mrpack_lite.py` → `_tmp\mrpack-lite\Azusa-26.3-lite-1.0.0.mrpack`
+- overrides：`mods/` 111（仅 `.jar`，不含 `.disabled`）、`config/` 160、`resourcepacks/` 8、`shaderpacks/` 5、`options.txt`
+- 打包时从 config 剔除的玩家个人数据：`config/oleda/`（127 MB waypoints.bin + device.key + 遥测）、`config/tslmod/beacon-terrain-cache/`、`config/xplus_keyhint/seen_players.json`、`config/roughlyenoughitems/hints.json`（含 UUID）、`config/voicechat/username-cache.json`、`config/resourceful-config-web.json`；`config/instance_mover.json` 的 `firstRunDone` 置 false；litematica / tweakermore 的绝对路径置空
+- 配置里 cherry → azusa：xaero 小地图 3 个 cherry 残留文件删除（azusa 已存在且 current_profile=azusa）；world-map 的 cherry.cfg 改名为 azusa.cfg 且 profile_name/注释改 azusa、client.cfg 的 current_profile=azusa
+- 保留的 cherry：minecraft 原生物品名（cherry_boat / cherry_chest_boat / cherry_leaves）
+- mrpack sha256 `2adc2c9b44b3770e81e650c6d57e872c5743eb2b3200054ae8626e8e34956306`，449,478,043 B
