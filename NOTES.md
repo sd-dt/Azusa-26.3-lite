@@ -8,3 +8,4 @@
 - 保留的 cherry：minecraft 原生物品名（cherry_boat / cherry_chest_boat / cherry_leaves）
 - mrpack sha256 `c086c230be5d73ce3a208b9f2ca4d626195117a52a3f459b37e45a0858861b05`，449,477,377 B
 - 1.0.1：更新 titlechanger 为 2.4.0-azusa2（ImageUtils.setWindowIcon 修正：主线程 execute + SDL_DestroySurface + stbi_image_free）
+- 1.0.2：以 1.0.1 mrpack 为底，仅替换 `overrides/config/xplus_keyhint/{tutorial.json,lang/zh_cn.json,lang/en_us.json}` 为新版（61 条提示 / 6 页）；脚本 `_tmp\build_mrpack_lite_v102.py`；mrpack sha256 `63990c1c7e8eb2b32e1d56633a7058e313e04172ed0093f46c7e5197c7bbee6b`，449,477,777 B

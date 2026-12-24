@@ -29,7 +29,7 @@
 
 ## 怎么装
 
-1. 在 [Releases](https://github.com/sd-dt/Azusa-26.3-lite/releases/latest) 下载 **`Azusa-26.3-lite-1.0.1.mrpack`**（449,477,377 B ≈ 428.7 MiB，完全离线完整包）。
+1. 在 [Releases](https://github.com/sd-dt/Azusa-26.3-lite/releases/latest) 下载 **`Azusa-26.3-lite-1.0.2.mrpack`**（449,477,777 B ≈ 428.7 MiB，完全离线完整包）。
 2. Prism Launcher / MultiMC：直接「导入整合包」；PCL2：把 `.mrpack` 拖进 PCL 窗口，或用「安装整合包 → 从本地文件」；Axolotl / Modrinth App：`整合包 → 从文件安装`。
 3. 启动即玩。材质包 / 光影已在 `options.txt` 里默认启用，模组全部就位，不需要再联网。
 4. 首次进入时，实例酱的搬家服务（instance-mover）会询问是否从其它版本目录迁移游戏数据，按需选即可。
@@ -39,7 +39,7 @@
 | 文件 | 说明 |
 |---|---|
 | `modrinth.index.json` | Modrinth 格式清单（`files: []`，零 CDN 下载项） |
-| Release 附件 | `v1.0.1` 完整包（`overrides/` 含 111 个模组 + config 159 + 材质包 8 + 光影 5 + `options.txt`） |
+| Release 附件 | `v1.0.2` 完整包（`overrides/` 含 111 个模组 + config 159 + 材质包 8 + 光影 5 + `options.txt`） |
 
 ## 已知限制
 
@@ -53,3 +53,4 @@
 |---|---|---|
 | 1.0.0 | 2026-12-22 | 首个版本：449,478,043 B（≈428.7 MiB）；111 模组 / config 160 / 材质包 8 / 光影 5 / `options.txt`；去除 cherry 配置残留、玩家个人数据（oleda 路径点、设备密钥等） |
 | 1.0.1 | 2026-12-22 | 修复 titlechanger 启动设置窗口图标时的原生崩溃（`ImageUtils.setWindowIcon` 错用 SDL_Surface.close → jemalloc free SDL 内存）：改主线程 + `SDL_DestroySurface` + 释放 STB 像素缓冲；449,477,377 B |
+| 1.0.2 | 2026-12-24 | 打包最新版 XPlus KeyHints 配置（按本包真实按键重写：61 条提示 / 6 页，新增 TSLmod、Oleda 介绍等）；其余同 1.0.1；449,477,777 B |
