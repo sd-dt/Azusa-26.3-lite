@@ -9,3 +9,4 @@
 - mrpack sha256 `c086c230be5d73ce3a208b9f2ca4d626195117a52a3f459b37e45a0858861b05`，449,477,377 B
 - 1.0.1：更新 titlechanger 为 2.4.0-azusa2（ImageUtils.setWindowIcon 修正：主线程 execute + SDL_DestroySurface + stbi_image_free）
 - 1.0.2：以 1.0.1 mrpack 为底，仅替换 `overrides/config/xplus_keyhint/{tutorial.json,lang/zh_cn.json,lang/en_us.json}` 为新版（61 条提示 / 6 页）；脚本 `_tmp\build_mrpack_lite_v102.py`；mrpack sha256 `63990c1c7e8eb2b32e1d56633a7058e313e04172ed0093f46c7e5197c7bbee6b`，449,477,777 B
+- 1.0.3：以 1.0.2 mrpack 为底，删除 `overrides/mods/ItemPhysicLite_FABRIC_v1.6.13_mc26.3.jar`、`overrides/config/itemphysiclite-client.json`、`overrides/config/carpet/default_carpet.conf`；脚本 `_tmp\build_mrpack_lite_v103.py`；mods 110 / config 157；mrpack sha256 `50ff17f147778e01b424645ea417bb2ea53581573a8a4cdd444afe1104c5d4f3`，449,451,765 B
