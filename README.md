@@ -2,7 +2,7 @@
 
 > Azusa 的 Minecraft **26.3 / Fabric 0.20.1** 轻量客户端整合包。全部模组内置、离线可装。
 >
-> 110 个模组 · 157 个配置文件 · 8 个材质包 · 5 个光影 · 1 个 `options.txt`
+> 111 个模组 · 158 个配置文件 · 8 个材质包 · 5 个光影 · 1 个 `options.txt`
 
 从 Azusa 26.3 主线包精简而来：保留完整的优化 / 体验模组，按实际按键环境重写了提示与键位配置，去掉了玩家个人数据。
 
@@ -10,8 +10,8 @@
 
 ## 包内容
 
-- **110 个模组**，全部内置在 `overrides/mods/`（`files: []`，零 CDN 下载项，装完即玩）
-- `config/` 157 个文件、`resourcepacks/` 8 个、`shaderpacks/` 5 个、`options.txt`
+- **111 个模组**，全部内置在 `overrides/mods/`（`files: []`，零 CDN 下载项，装完即玩）
+- `config/` 158 个文件、`resourcepacks/` 8 个、`shaderpacks/` 5 个、`options.txt`
 - 渲染与优化：Sodium 0.9.2 + Sodium Extra 0.9.5 + Reese's Sodium Options 2.2.5 + Iris 1.11.7 + Voxy 0.2.20-beta（同一套已验证兼容的组合）+ Lithium、C2ME、ImmediatelyFast、ModernFix、Entity Culling、Chunks Fade In 3.0.29、Ixeris、Voxy Server Side
 - 体验模组：Xaero 小地图/世界地图、Jade、REI、Litematica + malilib + Tweakeroo + MiniHUD + TweakerMore + Item Scroller、Litematica Printer、XPlus KeyHints、Zoomify、Toby's Camera、Voice Chat、WorldEdit、Flashback、Chord、InventoryProfilesNext、MouseTweaks、Controlling、BetterF3、AppleSkin 等
 - `options.txt` 已默认启用材质包与光影，语言 zh_cn
@@ -30,7 +30,7 @@
 
 ## 怎么装
 
-1. 在 [Releases](https://github.com/sd-dt/Azusa-26.3-lite/releases/latest) 下载 **`Azusa-26.3-lite-1.0.4.mrpack`**（449,556,850 B ≈ 428.7 MiB，完全离线完整包）。
+1. 在 [Releases](https://github.com/sd-dt/Azusa-26.3-lite/releases/latest) 下载 **`Azusa-26.3-lite-1.0.5.mrpack`**（449,582,560 B ≈ 428.8 MiB，完全离线完整包）。
 2. Prism Launcher / MultiMC：直接「导入整合包」；PCL2：把 `.mrpack` 拖进 PCL 窗口，或用「安装整合包 → 从本地文件」；Axolotl / Modrinth App：`整合包 → 从文件安装`。
 3. 启动即玩。材质包 / 光影已在 `options.txt` 里默认启用，模组全部就位，不需要再联网。
 4. 首次进入时，实例酱的搬家服务（instance-mover）会询问是否从其它版本目录迁移游戏数据，按需选即可。
@@ -40,7 +40,7 @@
 | 文件 | 说明 |
 |---|---|
 | `modrinth.index.json` | Modrinth 格式清单（`files: []`，零 CDN 下载项） |
-| Release 附件 | `v1.0.4` 完整包（`overrides/` 含 110 个模组 + config 157 + 材质包 8 + 光影 5 + `options.txt`） |
+| Release 附件 | `v1.0.5` 完整包（`overrides/` 含 111 个模组 + config 158 + 材质包 8 + 光影 5 + `options.txt`） |
 
 ## 已知限制
 
@@ -57,3 +57,4 @@
 | 1.0.2 | 2026-12-24 | 打包最新版 XPlus KeyHints 配置（按本包真实按键重写：61 条提示 / 6 页，新增 TSLmod、Oleda 介绍等）；其余同 1.0.1；449,477,777 B |
 | 1.0.3 | 2026-12-28 | 去掉物理掉落物模组 ItemPhysicLite（`ItemPhysicLite_FABRIC_v1.6.13_mc26.3.jar`）与 carpet 配置文件（`config/carpet/default_carpet.conf`、`config/itemphysiclite-client.json`）；110 模组 / config 157；449,451,765 B |
 | 1.0.4 | 2026-12-29 | 投影打印机换为 EMT+261223 并打补丁（去掉 `MixinBlockModelRendererSchematic` 注入参数里多余的 `boolean`，对齐 Litematica 0.29.2 的 5 参 `shouldRenderModelSide`），修复原理图方块不渲染的问题；其余同 1.0.3；449,556,850 B |
+| 1.0.5 | 2026-12-29 | 轻量版物品物理掉落（ItemPhysicLite）加回包内（`mods/ItemPhysicLite_FABRIC_v1.6.13_mc26.3.jar` + `config/itemphysiclite-client.json`）；其余同 1.0.4；111 模组 / config 158；449,582,560 B |
