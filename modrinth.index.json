@@ -1,10 +1,71 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "1.0.5",
+  "versionId": "1.0.6",
   "name": "Azusa-26.3-lite",
-  "summary": "Azusa 26.3 轻量客户端整合包（MC 26.3 / Fabric 0.20.1），模组全内置，离线可装",
-  "files": [],
+  "summary": "Azusa 26.3 轻量客户端整合包（MC 26.3 / Fabric 0.20.1），105 模组内置 + 4 文件走 Modrinth CDN",
+  "files": [
+    {
+      "path": "mods/[穿牌开箱+] clickthrough-plus-3.6.6-26.3-fabric.jar",
+      "hashes": {
+        "sha1": "12a3964c80ce3d6386bc55aa9fba7d71f231d9d0",
+        "sha512": "0281e90b37a747ae86fbcf17d859ebaf2af72d32277e1b711c2d18b74b8f13cac69f23eac196202a6ef454de66405616ed5e61bf8c325109536cbc8009dbe262"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/fJi8nm80/versions/9tiMUGtS/clickthrough-plus-3.6.6%2B26.3-fabric.jar"
+      ],
+      "fileSize": 54926
+    },
+    {
+      "path": "mods/fzzy_config-0.7.7+fix3+26.3.jar",
+      "hashes": {
+        "sha1": "373b6365bb9f447d2810c151ec2f698ee789366f",
+        "sha512": "bbf47ab921fec1215d6e59ab0d875b565c22bbf039ae985b6e64313412b66835c443006c428ac9b8ef7ba396a4e0aa2bb0d65126c95a595bc56376655cb1c9ee"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/hYykXjDp/versions/YkOumqzV/fzzy_config-0.7.7%2Bfix3%2B26.3.jar"
+      ],
+      "fileSize": 2375413
+    },
+    {
+      "path": "mods/peek-fabric-1.6.2+26.3.jar",
+      "hashes": {
+        "sha1": "0bc7455e63daddf6e2ac92f9b58f3470ac3b0001",
+        "sha512": "a98d8fcffd9e7a2a359db707822e16426ec41db7d05d6c09defaffbe0c3ebc993c361687d1af1e3beaf7e88d28e2c8798df0c6a0e83f42ca834cf12657c0d2f6"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/TnOXNf5e/versions/z3SLMFEO/peek-fabric-1.6.2%2B26.3.jar"
+      ],
+      "fileSize": 679010
+    },
+    {
+      "path": "shaderpacks/photon_v1.4.zip",
+      "hashes": {
+        "sha1": "96c7730f5891a42e39bbf1f0f5a98fa99628a7fe",
+        "sha512": "2dec87084dccf91a72a06235ecbfb3627f066699b5f70583f06077cba61433aedbfa6af28eb68bf1cdc726149cc3d9a587517cfab59e6a24e9d6a40b6874d655"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/lLqFfGNs/versions/BnGklH5y/photon_v1.4.zip"
+      ],
+      "fileSize": 3857333
+    }
+  ],
   "dependencies": {
     "minecraft": "26.3",
     "fabric-loader": "0.20.1"
